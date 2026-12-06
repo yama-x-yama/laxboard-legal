@@ -1,5 +1,13 @@
 # Lacrosse Board — legal
 
+> **Moved (2026-12-06).** Lacrosse Board is on the App Store, and its pages
+> now live at <https://ourpins.app/lax-board/> (`yama-x-yama/ourpins-web`).
+> The three pages here only redirect: `index.html` to `/lax-board/support/`,
+> the policies to `/lax-board/privacy/` and `/lax-board/en/privacy/`. Keep
+> them: builds, AdMob and old links still point here. The policy text is
+> edited in ourpins-web now, not here. The same redirects sit in
+> `ourpins/ourpins.github.io` under `laxboard-legal/`.
+
 The public privacy policy for **Lacrosse Board** (home-screen name *Lax Board*),
 the iPhone lacrosse tactics board. Static pages, served by GitHub Pages at
 <https://ourpins.github.io/laxboard-legal/>.
